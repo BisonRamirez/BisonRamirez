@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey folks, I'm BisonRamirez 💻
 
-<!--
-**BisonRamirez/BisonRamirez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer. Always be shipping.
 
-Here are some ideas to get you started:
+> Hi there, I'm a researcher. Playing with databases. Working mostly in Kotlin. Enjoys fishing and violin.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building an open-source library
+- 💬 Ask me about CLI design
+- 🌱 Learning Catalan and Bulgarian
+- side projects
+- testing
+- open source
+- Never far from tabletop RPGs
+- Weekends are for side projects and long walks
+- `C#`
+- `Java`
+- `Go`
+- `TypeScript, React & Node.js`
+- `Julia`
